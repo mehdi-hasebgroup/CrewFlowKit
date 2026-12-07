@@ -1,15 +1,44 @@
 # CrewFlowKit
 
-**An open-source framework for building AI-powered workforce systems.**
+**An open-source framework for designing, coordinating, and operating AI-powered workforces.**
 
-CrewFlowKit is being prepared as a reusable, community-oriented project. The initial development materials are being assembled on the `initial-public-draft` branch and are not yet a stable release.
+CrewFlowKit is an early-stage, provider-agnostic project for organizing AI workers, workflows, human review, knowledge sources, and operational safeguards.
 
-This repository is at an early stage. Documentation, examples, implementation status, contribution guidance, and security practices will be reviewed before a first public release.
+> **Status: early draft.** This repository contains design documentation and starter templates. It is not a finished product or production-ready automation platform.
 
-## Development
+## Aims
+- Consistent definitions for AI worker roles and responsibilities
+- Reusable workflow patterns for multi-step work
+- Human review and approval checkpoints
+- Provider-neutral model configuration patterns
+- Knowledge-base templates with data-boundary guidance
+- Testing, observability, and operational checklists
 
-For the current working draft, see the [initial-public-draft branch](https://github.com/mehdi-hasebgroup/CrewFlowKit/tree/initial-public-draft).
+## Principles
+1. Human accountability for consequential actions.
+2. Least privilege for tools, data, and credentials.
+3. Provider neutrality across role and workflow definitions.
+4. Traceability without logging secrets.
+5. Privacy by design; use synthetic examples only.
+6. Honest distinction between proposed, implemented, and tested capabilities.
 
-## Status
+## Repository map
+- `docs/` — concepts, architecture, setup, and security
+- `agents/` — example worker role specifications
+- `workflows/` — workflow patterns and control points
+- `templates/` — reusable knowledge and task templates
+- `providers/` — illustrative provider configuration
+- `examples/` — synthetic example
+- `tests/` — initial validation checklist
 
-Pre-release / initial project setup. Do not treat this repository as production-ready.
+## Quick start
+Read [Getting Started](docs/getting-started.md), [Architecture](docs/architecture.md), and [Security](docs/security.md). Adapt templates to a non-sensitive test project before connecting real systems.
+
+## Current limitations
+This draft does not include a complete runtime, executable orchestration engine, production integrations, authentication service, or validated deployment package.
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+No license has been selected yet. Do not assume unrestricted reuse until a license is added and ownership is confirmed.

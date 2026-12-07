@@ -1,0 +1,17 @@
+{
+  "default_provider": "replace-with-provider-id",
+  "providers": {
+    "replace-with-provider-id": {
+      "base_url": "https://api.example.invalid/v1",
+      "model": "replace-with-model-id",
+      "api_key_env": "CREWFLOWKIT_API_KEY",
+      "timeout_seconds": 60,
+      "max_retries": 2
+    }
+  },
+  "notes": [
+    "Illustrative schema only; no provider integration is included.",
+    "Store credentials in environment variables or a secret manager.",
+    "Never commit real API keys, tokens, or organization identifiers."
+  ]
+}
